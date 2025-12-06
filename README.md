@@ -2,6 +2,11 @@
 
 A production-quality Expo (React Native + TypeScript) app demonstrating offline-first architecture with conflict resolution, deterministic sync, and optimistic UI.
 
+## Demo
+
+[▶️ Watch the demo](https://drive.google.com/file/d/1rBS7FbPQ6cqc2BwLGOGDT2qZWAwuHXqC/view?usp=sharing)
+
+
 ## 🎯 Features
 
 ### Core Features
