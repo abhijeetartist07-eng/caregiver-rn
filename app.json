@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Baby Sync",
+    "slug": "baby-sync",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.babysync.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.babysync.app"
+    },
+    "web": {},
+    "scheme": "baby-sync",
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}
+
